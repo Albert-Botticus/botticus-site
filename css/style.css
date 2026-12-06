@@ -318,3 +318,7 @@ a.card.link h3 { color: var(--ink); }
 
 /* Lists inside dark sections (phone section, Dec 2026) */
 ul.on-dark strong { color: var(--white); }
+/* Custom software section (dark) */
+.section.dark a.card.link h3 { color: var(--white); }
+.section.dark a.card.link strong { color: var(--gold); }
+.section.dark .card .num { color: var(--gold); font-family: Fraunces, serif; }
