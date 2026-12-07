@@ -26,6 +26,12 @@
   <meta property="og:site_name" content="Botticus">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://botticus.com/img/og-card.png?v=3">
+<!-- Google Analytics (consent mode) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-FW3N5J6FLX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]});
+gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+(function(){var c;try{c=localStorage.getItem('cookie-choice')}catch(e){}if(c==='no')gtag('consent','update',{analytics_storage:'denied'});if(c==='yes')gtag('consent','update',{analytics_storage:'granted'});})();
+gtag('js',new Date());gtag('config','G-FW3N5J6FLX');</script><!-- End Google Analytics -->
 </head>
 <body>
 
@@ -174,5 +180,14 @@
 
 <script src="js/main.js?v=7"></script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1b05e926ace64c1e8294611c839e79e1"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cookie notice --><script>(function(){var k='cookie-choice';try{if(localStorage.getItem(k))return}catch(e){return}
+function go(){var d=document.createElement('div');d.setAttribute('role','region');d.setAttribute('aria-label','Cookie notice');
+d.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:640px;margin:0 auto;background:#111;color:#fff;padding:12px 14px;border-radius:10px;font:inherit;font-size:14px;line-height:1.4;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 4px 18px rgba(0,0,0,.25)';
+d.innerHTML='<span style="flex:1 1 240px">We use cookies to see how visitors use this site. <a href="/privacy.html" style="color:#fff;text-decoration:underline">Details</a></span>'+
+'<button type="button" data-v="no" style="font:inherit;font-size:14px;background:transparent;color:#fff;border:1px solid #fff;border-radius:999px;padding:6px 14px;cursor:pointer">No thanks</button>'+
+'<button type="button" data-v="yes" style="font:inherit;font-size:14px;background:#fff;color:#111;border:0;border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:600">OK</button>';
+d.addEventListener('click',function(e){var v=e.target&&e.target.getAttribute&&e.target.getAttribute('data-v');if(!v)return;try{localStorage.setItem(k,v)}catch(x){}
+if(window.gtag)gtag('consent','update',{analytics_storage:v==='yes'?'granted':'denied'});d.remove();});document.body.appendChild(d);}
+if(document.body)go();else document.addEventListener('DOMContentLoaded',go);})();</script><!-- End cookie notice -->
 </body>
 </html>
