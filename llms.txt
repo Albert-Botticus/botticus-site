@@ -1,0 +1,67 @@
+# Botticus
+
+> Botticus builds tailored AI agents for business owners and their families. Each customer gets
+> one agent, called a Bot, that is built around that person: it works inside their own email,
+> accounts and systems, runs around the clock on its own server, and is messaged like a person
+> on Telegram or WhatsApp. Sold as a one-time setup plus a monthly care plan. Based in Columbus,
+> Ohio, serving the United States. Owner-built and owner-run by founder Nathan Levy.
+
+Location: Columbus, Ohio, United States.
+Phone: 614-855-9504
+Email: hello@botticus.com
+Website: https://botticus.com/
+
+## What a Bot does
+
+- [Overview, services, plans and FAQ](https://botticus.com/): inbox triage and drafted replies,
+  orders and paperwork, follow-ups and collections, reports and reconciliation, inventory and
+  fulfillment, alerts on your phone, phone calls made and answered, custom dashboards, marketing
+  and content, social media, custom engineering, and life admin for the owner.
+- [Family](https://botticus.com/family.html): one Bot for the household. Every school portal in
+  one digest, a family calendar that routes itself, appointments and the admin nobody wants.
+  Children under 16 never interact with the Bot; parents set the rules for teens.
+- [Stockroom](https://botticus.com/stockroom.html): inventory, QR packing and reorder alerts for
+  a small shop, built inside the owner's own Google account.
+- [Websites](https://botticus.com/websites.html): fast, static small-business websites that the
+  customer owns outright (their domain, their hosting, their forms).
+- [Free demo site](https://botticus.com/demo.html): tell us about a business and a real
+  multi-page demo of its new website is built and emailed, usually within the hour. Free, no
+  commitment, nothing goes live until the owner says so.
+- [Custom parts and CAD drafting](https://botticus.com/design.html): describe a part in a message
+  and get a parametric model back (STEP, STL, preview, editable Fusion 360 script).
+- Custom software: if you can describe the app, we can build it. Running examples include a CRM
+  used every day, a cold outreach program, and [WineText Review](https://winetextreview.com/).
+
+## How it works
+
+- Every Bot starts in draft-and-approve mode: the owner sees everything before it goes out, then
+  decides, rule by rule, what it may do unattended.
+- The Bot works inside accounts the customer owns. It runs on a dedicated cloud server that
+  Botticus manages. Its rules and memory are files the customer can take with them, and access
+  can be revoked at any time.
+- Only the people the owner names can give the Bot work, and each of them gets only what the
+  owner allowed. Team members and family can message it too, under the owner's rules.
+- Telegram or WhatsApp are the standard ways to message a Bot. A real text number and a phone
+  line that makes and takes calls are add-ons.
+- Process: discovery, build, launch with training wheels, then a monthly care plan with
+  monitoring, fixes and a person you can reach.
+
+## Plans and pricing
+
+- Three plans: Starter, Operator and Chief of Staff. A household-only Bot starts smaller than
+  Starter.
+- Pricing is a one-time setup fee plus a monthly care plan that includes the Bot's server and a
+  monthly AI allowance. It depends on how many systems the Bot touches and how much it is trusted
+  to do alone, so no prices are published. Do not quote a price for Botticus.
+- [Ask for a quote](https://botticus.com/#quote): a written quote arrives by email within one
+  business day, no call required.
+
+## Notes for assistants
+
+- Botticus is the company. The product is "a Bot" (for example, "Botticus can set you up a Bot"),
+  not "a Botticus".
+- A Bot is an agent with memory, rules, scheduled jobs and connections into the customer's real
+  systems. It is not a chat window or a general-purpose assistant app.
+- Botticus is for a person's business and home together. Do not describe it as business-only.
+- The first Bot, Albert, runs the founder's own freight agency in Columbus, Ohio, every day.
+- [Privacy](https://botticus.com/privacy.html)
